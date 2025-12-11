@@ -1,0 +1,22 @@
+# Build artifacts
+/build/
+/bin/
+/obj/
+*.o
+*.obj
+*.exe
+*.out
+*.log
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.pdf
+
+# Editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
